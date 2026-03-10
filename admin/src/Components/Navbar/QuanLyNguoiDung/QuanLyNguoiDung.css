@@ -1,0 +1,766 @@
+/* Quan Ly Nguoi Dung Styles */
+.quan-ly-nguoi-dung {
+    padding: 20px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+.quan-ly-nguoi-dung-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    color: #374151;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+.quan-ly-nguoi-dung-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.stats-btn {
+    background: white;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.stats-btn:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+/* Filters */
+.quan-ly-nguoi-dung-filters {
+    display: flex;
+    gap: 20px;
+    align-items: end;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.filter-group input,
+.filter-group select {
+    padding: 10px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    min-width: 200px;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.refresh-btn {
+    background: white;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    height: fit-content;
+}
+
+.refresh-btn:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+/* Table */
+.quan-ly-nguoi-dung-table-container {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.quan-ly-nguoi-dung-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.quan-ly-nguoi-dung-table th {
+    background: #f8fafc;
+    color: #374151;
+    padding: 15px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.quan-ly-nguoi-dung-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+.quan-ly-nguoi-dung-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.quan-ly-nguoi-dung-table tbody tr:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.01);
+}
+
+/* Badges */
+.role-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid;
+}
+
+.role-admin {
+    background: #fef2f2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.role-user {
+    background: #eff6ff;
+    color: #2563eb;
+    border-color: #bfdbfe;
+}
+
+.role-default {
+    background: #f9fafb;
+    color: #6b7280;
+    border-color: #d1d5db;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid;
+}
+
+.status-active {
+    background: #f0fdf4;
+    color: #16a34a;
+    border-color: #bbf7d0;
+}
+
+.status-inactive {
+    background: #f9fafb;
+    color: #6b7280;
+    border-color: #d1d5db;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.view-btn,
+.role-btn,
+.toggle-btn {
+    padding: 6px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.2s ease;
+    background: white;
+    color: #374151;
+    font-weight: 500;
+}
+
+.view-btn:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.role-btn.promote {
+    border-color: #f59e0b;
+    color: #f59e0b;
+}
+
+.role-btn.promote:hover {
+    background: #f59e0b;
+    color: white;
+}
+
+.role-btn.demote {
+    border-color: #6b7280;
+    color: #6b7280;
+}
+
+.role-btn.demote:hover {
+    background: #6b7280;
+    color: white;
+}
+
+.toggle-btn.activate {
+    border-color: #10b981;
+    color: #10b981;
+}
+
+.toggle-btn.activate:hover {
+    background: #10b981;
+    color: white;
+}
+
+.toggle-btn.deactivate {
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+.toggle-btn.deactivate:hover {
+    background: #ef4444;
+    color: white;
+}
+
+/* Loading */
+.loading {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #6c757d;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px;
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pagination-btn {
+    padding: 10px 20px;
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #374151;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination-info {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    padding: 20px;
+    box-sizing: border-box;
+    animation: modalOverlayFadeIn 0.3s ease-out;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 85vh;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    animation: modalSlideIn 0.3s ease-out;
+    position: relative;
+    z-index: 10000;
+    border: none;
+    margin: auto;
+}
+
+.modal-content.stats-modal {
+    max-width: 700px;
+    width: 95%;
+}
+
+@keyframes modalSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes modalOverlayFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #e5e7eb;
+    background: white;
+    color: #374151;
+    border-radius: 12px 12px 0 0;
+    position: relative;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.close-btn {
+    background: transparent;
+    border: none;
+    color: #6b7280;
+    font-size: 20px;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.modal-body {
+    padding: 24px;
+    max-height: calc(85vh - 120px);
+    overflow-y: auto;
+}
+
+/* User Section */
+.user-section {
+    margin-bottom: 24px;
+}
+
+.user-section h3 {
+    margin: 0 0 16px 0;
+    color: #374151;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.info-grid>div {
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-grid>div:last-child {
+    border-bottom: none;
+}
+
+.info-grid strong {
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+    min-width: 120px;
+}
+
+/* Action Buttons Modal */
+.action-buttons-modal {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.role-btn-modal,
+.toggle-btn-modal {
+    padding: 10px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: white;
+    color: #374151;
+}
+
+.role-btn-modal.promote {
+    border-color: #f59e0b;
+    color: #f59e0b;
+}
+
+.role-btn-modal.promote:hover {
+    background: #f59e0b;
+    color: white;
+}
+
+.role-btn-modal.demote {
+    border-color: #6b7280;
+    color: #6b7280;
+}
+
+.role-btn-modal.demote:hover {
+    background: #6b7280;
+    color: white;
+}
+
+.toggle-btn-modal.activate {
+    border-color: #10b981;
+    color: #10b981;
+}
+
+.toggle-btn-modal.activate:hover {
+    background: #10b981;
+    color: white;
+}
+
+.toggle-btn-modal.deactivate {
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+.toggle-btn-modal.deactivate:hover {
+    background: #ef4444;
+    color: white;
+}
+
+.role-btn-modal:hover,
+.toggle-btn-modal:hover {
+    transform: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Stats Modal */
+.stats-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    border-color: #d1d5db;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.stat-number {
+    font-size: 24px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Monthly Stats */
+.monthly-stats {
+    margin-top: 24px;
+}
+
+.monthly-stats h3 {
+    margin: 0 0 16px 0;
+    color: #374151;
+    font-size: 16px;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+.monthly-chart {
+    display: flex;
+    gap: 12px;
+    align-items: end;
+    justify-content: center;
+    padding: 16px;
+    background: #f9fafb;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.month-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 80px;
+}
+
+.month-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6c757d;
+    text-align: center;
+}
+
+.month-bar {
+    width: 40px;
+    height: 120px;
+    background: #e9ecef;
+    border-radius: 20px;
+    display: flex;
+    align-items: end;
+    overflow: hidden;
+}
+
+.month-fill {
+    width: 100%;
+    background: #3b82f6;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    min-height: 20px;
+}
+
+.month-count {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .quan-ly-nguoi-dung {
+        padding: 10px;
+    }
+
+    .quan-ly-nguoi-dung-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .quan-ly-nguoi-dung-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-group input,
+    .filter-group select {
+        min-width: auto;
+    }
+
+    .quan-ly-nguoi-dung-table-container {
+        overflow-x: auto;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .action-buttons-modal {
+        flex-direction: column;
+    }
+
+    .stats-overview {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .monthly-chart {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+/* Additional modal improvements */
+.modal-overlay {
+    overflow-y: auto;
+    pointer-events: all;
+}
+
+.modal-overlay::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.modal-content {
+    margin: auto;
+    transform-origin: center center;
+    pointer-events: all;
+}
+
+/* Smooth scrollbar for modal content */
+.modal-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Enhanced backdrop blur for better visual separation */
+@supports (backdrop-filter: blur(4px)) {
+    .modal-overlay {
+        backdrop-filter: blur(4px) saturate(100%);
+        -webkit-backdrop-filter: blur(4px) saturate(100%);
+    }
+}
+
+/* Fallback for browsers that don't support backdrop-filter */
+@supports not (backdrop-filter: blur(4px)) {
+    .modal-overlay {
+        background: rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* Ensure modal completely covers the screen */
+.modal-overlay {
+    min-height: 100vh;
+    min-width: 100vw;
+}
+
+/* Prevent any content from showing through */
+.modal-overlay * {
+    box-sizing: border-box;
+}
+
+/* Make sure modal content is always on top */
+.modal-content {
+    position: relative;
+    z-index: 10001;
+}

@@ -1,0 +1,16 @@
+<svg width="266" height="65" viewBox="0 0 266 65" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<!-- Logo Icon -->
+<rect width="64" height="64" rx="16" fill="url(#pattern0_1_3)"/>
+<defs>
+<pattern id="pattern0_1_3" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1_3" transform="scale(0.015625)"/>
+</pattern>
+<image id="image0_1_3" width="64" height="64" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAsTAAALEwEAmpwYAAADDklEQVR4nO2az2sTQRTHv5u0aWMrtaL4o6hY8OJBEEVBKggqCB48ePHgwYMXL/4DXvwHvHjx4MGLBy8ePHjwIHjx4EGQgqAoWkVBq1Zr0zRNs87I7kKTbJJNdjdpyXzg0Gwy82Y+897Mm50ZQkpKSkpKSkrKf0fN7/l6vX6iFV+v18/tNkfhNSiKcjHP6wPAaQCPATwF8AjAjW4TsHPqyFb8XQAPut37N2kA54D7AH4CeC3dU5JvXRcA+gG8ktJUlddfATwB8BjAbQCjAE5RShPtJKLdBEhZV/IKAI8BbNB9ILW9B3BV0/T7lNJTlNJRSul5SukFSuk0pfSaLh9cUkoHWr22HQI0TbsB4AnvjSrW25qmPaSUDlJKz1BKR1gbupayzEuAqqoXJVu+G5jLy/rDGl8FMKNZf2gU/qmu68MAgmwHACjcvjEp/asAXtA96SKAec36Y6M3T+i6PtQu/pEDW74T7FZ3lH6ZbZouX/KG+h1KaZDtgAAAHejy5vJqS/hbhmGckQm8dQDwgp2OYRgnOoWn8BoUnrOXr7MuQVdXVy9pmjbKD69Z+qkrgH0AfvMLzbDLCw0MDOCAL46J2zcukYXKNgwjWC6XR/nJ2XdR2sxrC4CfUtpb7OhcHl5cXBxhO4D1+hfJtUKhcIr5xTbAXQCH2Angd26TXC8UCnxnhR9ie+NJE/SQf6jNLHW1x/nNxe8L+YL+mO3MZrO5fgCH+HE3/TI3w93a+R4AeG+TH8rlcmg6nT7Z6x8/ToCu64OSqJ7wVD5qJN8xATyMplKp6Ww22w/gp5QmrLWCJOAaJaRfFEWGCSGnq/5tE5AE+fl+AXs/gWw2W+gGfs8EAACZ99RN2P8C7G4z3y3YN73XsLMBWwXwCkAVRuVn5IvdAN46gE2BVYPRcRH/rQE4v5O4Zx2w8ysI/7oDON/CsJ2ftB/KNjtY9xQ1eiwJaPkm5PUjkZ3A+w57IHI6l1IKlxeyKqWH2Oyo6BVeu4v/xR1ASunRrri//DxKSkpKSkpKSkrKrtN/ANSo6xcYsaNSAAAAAElFTkSuQmCC"/>
+</defs>
+
+<!-- Sigma Vie Text -->
+<text x="80" y="35" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#171717">Sigma Vie</text>
+
+<!-- Admin Panel Text (smaller, red) -->
+<text x="80" y="55" font-family="Arial, sans-serif" font-size="12" fill="#EB423F">Admin Panel</text>
+</svg>
