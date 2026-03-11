@@ -1,0 +1,108 @@
+.ve-chung-toi {
+    padding: 0;
+    min-height: 60vh;
+    width: 100%;
+    display: block;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.about-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-subtitle {
+    text-align: center;
+    font-size: 16px;
+    font-style: italic;
+    color: #6b7280;
+    /* xám trung bình, không quá đậm */
+    margin-top: -36px;
+    /* kéo gần tiêu đề hơn một chút */
+    margin-bottom: 32px;
+}
+
+.about-section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #000000;
+    padding-bottom: 10px;
+}
+
+.about-section p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.about-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-section li {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 10px;
+    padding-left: 0;
+    position: relative;
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.about-section li:before {
+    content: "";
+    position: absolute;
+    left: 0;
+}
+
+.contact-info {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #ff4141;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.contact-info strong {
+    color: #000000;
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .about-content h1 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        padding: 20px;
+    }
+
+    .about-section h2 {
+        font-size: 22px;
+    }
+}

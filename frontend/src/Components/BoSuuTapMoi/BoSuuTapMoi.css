@@ -1,0 +1,271 @@
+.bospmoi {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    padding: 20px 0;
+    position: relative;
+}
+
+.bospmoi-top-button {
+    text-align: center;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.bospmoi-view-more-btn {
+    background-color: #2c2c2c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 24px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.bospmoi-view-more-btn:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Legacy button styles for backward compatibility */
+.bospmoi-top-button button {
+    background-color: #2c2c2c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 24px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bospmoi-top-button button:hover {
+    background-color: #1a1a1a;
+}
+
+.bospmoi-title-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 5px;
+    height: 120px;
+}
+
+.bospmoi-title-bg {
+    position: absolute;
+    font-size: 120px;
+    font-weight: 700;
+    color: #E0E0E0;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    z-index: 0;
+    user-select: none;
+    pointer-events: none;
+    line-height: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.bospmoi-title {
+    position: relative;
+    color: #333333;
+    font-size: 32px;
+    font-weight: 500;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    transform: translateY(20px);
+    line-height: 1.2;
+}
+
+.bospmoi-carousel-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    margin: 10px auto 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.BoSuuTap {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding: 20px 0;
+    flex: 1;
+    width: 100%;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.BoSuuTap::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.BoSuuTap>* {
+    flex-shrink: 0;
+    width: calc((100% - 90px) / 4);
+    /* 4 items với 3 gaps (30px * 3 = 90px) */
+    min-width: calc((100% - 90px) / 4);
+}
+
+.BoSuuTap .sanpham {
+    max-width: 220px;
+}
+
+.BoSuuTap .sanpham p {
+    font-size: 14px;
+}
+
+.BoSuuTap .GiaSanPhamMoi,
+.BoSuuTap .GiaSanPhamCu {
+    font-size: 15px;
+}
+
+.carousel-arrow {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.carousel-arrow:hover {
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: scale(1.1);
+}
+
+.carousel-arrow-left {
+    left: -25px;
+}
+
+.carousel-arrow-right {
+    right: -25px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .bospmoi-carousel-wrapper {
+        max-width: 1000px;
+    }
+
+    .BoSuuTap {
+        gap: 25px;
+    }
+
+    .carousel-arrow {
+        width: 45px;
+        height: 45px;
+    }
+
+    .carousel-arrow-left {
+        left: -20px;
+    }
+
+    .carousel-arrow-right {
+        right: -20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .bospmoi-title-wrapper {
+        height: 90px;
+        margin-bottom: 8px;
+    }
+
+    .bospmoi-title-bg {
+        font-size: 90px;
+        letter-spacing: 6px;
+    }
+
+    .bospmoi-title {
+        font-size: 28px;
+        transform: translateY(15px);
+    }
+
+    .bospmoi-carousel-wrapper {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .BoSuuTap {
+        gap: 20px;
+    }
+
+    .carousel-arrow {
+        width: 40px;
+        height: 40px;
+    }
+
+    .carousel-arrow-left {
+        left: 10px;
+    }
+
+    .carousel-arrow-right {
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bospmoi-title-wrapper {
+        height: 70px;
+        margin-bottom: 5px;
+    }
+
+    .bospmoi-title-bg {
+        font-size: 70px;
+        letter-spacing: 4px;
+    }
+
+    .bospmoi-title {
+        font-size: 24px;
+        transform: translateY(12px);
+    }
+
+    .bospmoi-carousel-wrapper {
+        padding: 0 15px;
+    }
+
+    .BoSuuTap {
+        gap: 15px;
+    }
+
+    .carousel-arrow {
+        width: 35px;
+        height: 35px;
+    }
+
+    .carousel-arrow svg {
+        width: 18px;
+        height: 18px;
+    }
+}

@@ -1,0 +1,173 @@
+.khuyen-mai-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #f9fafb;
+    min-height: calc(100vh - 200px);
+}
+
+.khuyen-mai-container {
+    max-width: 1200px;
+    width: 100%;
+}
+
+.khuyen-mai-container h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.promo-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.promo-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-image-container {
+    width: 100%;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.promo-image {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.promo-card h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000000;
+    margin: 0 0 12px 0;
+}
+
+.promo-card p {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.promo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    gap: 12px;
+}
+
+.promo-header h2 {
+    flex: 1;
+    margin: 0;
+}
+
+.promo-badge {
+    background: #10b981;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.promo-description {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 12px 0;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.promo-details {
+    margin: 16px 0;
+    padding: 16px;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+.promo-details>div {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #374151;
+}
+
+.promo-details strong {
+    color: #111827;
+    font-weight: 600;
+}
+
+.promo-discount {
+    font-size: 16px;
+    color: #ff4141;
+    font-weight: 600;
+}
+
+.promo-min-purchase {
+    color: #6b7280;
+}
+
+.promo-dates {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.promo-code {
+    font-weight: 600;
+    color: #ff4141 !important;
+    margin-top: 16px !important;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    font-size: 13px;
+}
+
+.loading-message,
+.empty-message {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6b7280;
+}
+
+.loading-message p,
+.empty-message p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.empty-message p:first-child {
+    font-size: 18px;
+    font-weight: 600;
+    color: #374151;
+}
+
+@media (max-width: 768px) {
+    .promo-section {
+        grid-template-columns: 1fr;
+    }
+
+    .promo-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .promo-badge {
+        margin-top: 8px;
+    }
+}

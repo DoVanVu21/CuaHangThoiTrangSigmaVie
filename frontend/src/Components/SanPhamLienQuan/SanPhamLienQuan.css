@@ -1,0 +1,53 @@
+.san-pham-lien-quan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 120px 170px;
+}
+
+.san-pham-lien-quan h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.san-pham-lien-quan hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.san-pham-lien-quan-sanpham {
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .san-pham-lien-quan {
+        margin: 60px 20px;
+    }
+
+    .san-pham-lien-quan h1 {
+        font-size: 40px;
+    }
+
+    .san-pham-lien-quan-sanpham {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .san-pham-lien-quan h1 {
+        font-size: 30px;
+    }
+
+    .san-pham-lien-quan-sanpham {
+        gap: 15px;
+    }
+}

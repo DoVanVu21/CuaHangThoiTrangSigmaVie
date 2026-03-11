@@ -1,0 +1,26 @@
+.simple-image {
+    transition: opacity 0.3s ease;
+}
+
+.simple-image.loading {
+    opacity: 0.6;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+.simple-image.error {
+    opacity: 0.8;
+    filter: grayscale(30%);
+    border: 2px dashed #ccc;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}

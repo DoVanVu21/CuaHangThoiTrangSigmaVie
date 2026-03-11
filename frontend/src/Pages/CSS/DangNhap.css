@@ -1,0 +1,48 @@
+.dang-nhap-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 16px;
+}
+
+.dang-nhap-card {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.dang-nhap-card h1 {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.dang-nhap-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.dang-nhap-form input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.dang-nhap-button {
+    margin-top: 8px;
+    padding: 12px;
+    border: none;
+    background: #111827;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dang-nhap-button:disabled {
+    opacity: 0.7;
+    cursor: default;
+}

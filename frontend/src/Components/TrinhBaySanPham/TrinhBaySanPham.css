@@ -1,0 +1,513 @@
+.trinh-bay-san-pham {
+    display: flex;
+    margin: 0px auto;
+    justify-content: center;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.trinh-bay-san-pham-left {
+    display: flex;
+    gap: 17px;
+    align-items: flex-start;
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+    align-self: flex-start;
+}
+
+.trinh-bay-san-pham-img-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: 700px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.trinh-bay-san-pham-img-list::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.trinh-bay-san-pham-img-list .simple-image {
+    height: 163px;
+    width: auto;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.trinh-bay-san-pham-img-list .simple-image:hover {
+    border-color: #888;
+    opacity: 0.8;
+}
+
+.trinh-bay-san-pham-img-list .simple-image.active {
+    border-color: #000;
+    opacity: 1;
+}
+
+.trinh-bay-san-pham-img {
+    display: flex;
+    flex-direction: column;
+}
+
+.trinh-bay-san-pham-img .simple-image {
+    width: 586px;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.trinh-bay-san-pham-right {
+    margin: 0px 70px;
+    display: flex;
+    flex-direction: column;
+    max-height: 100vh;
+    overflow-y: auto;
+    padding-right: 10px;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.trinh-bay-san-pham-right::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.trinh-bay-san-pham-right h1 {
+    color: #3d3d3d;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.ten-san-pham {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 10px 0 14px;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 10px 0 4px;
+}
+
+.price-old-line {
+    color: #9ca3af;
+    text-decoration: line-through;
+    font-size: 18px;
+}
+
+.price-new-strong {
+    color: #111827;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.badge-free-ship {
+    padding: 6px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 999px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.shipping-note {
+    color: #6b7280;
+    margin: 0 0 8px;
+}
+
+.saving-note {
+    color: #ef4444;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.btn-full-black {
+    width: 100%;
+    height: 56px;
+    background: #000;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.btn-full-black:hover {
+    filter: brightness(0.95);
+}
+
+.size-selector {
+    margin-top: 14px;
+}
+
+.size-label {
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.size-label span {
+    font-weight: 700;
+}
+
+.size-list {
+    display: flex;
+    gap: 8px;
+}
+
+.size-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    color: #111827;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.size-btn.active {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+.qty {
+    margin-top: 16px;
+}
+
+.qty-label {
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.qty-box {
+    width: 180px;
+    height: 48px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    background: #fff;
+}
+
+.qty-btn {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #6b7280;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-display {
+    font-weight: 700;
+    color: #111827;
+}
+
+.trinh-bay-san-pham-right-category {
+    margin-top: 10px;
+}
+
+.trinh-bay-san-pham-right-category span {
+    font-weight: 600;
+}
+
+.product-description {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.description-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.description-content {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.description-content p {
+    margin-bottom: 12px;
+}
+
+.description-content p:first-child {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.trinh-bay-san-pham-right {
+    margin: 0px 70px;
+    display: flex;
+    flex-direction: column;
+}
+
+.trinh-bay-san-pham-info-below {
+    margin-top: 0;
+    width: 100%;
+}
+
+@media(max-width: 1280px) {
+    .trinh-bay-san-pham {
+        margin: 0px 60px;
+    }
+
+    .trinh-bay-san-pham-left {
+        gap: 10px;
+    }
+
+    .trinh-bay-san-pham-img-list {
+        gap: 10px;
+    }
+
+    .trinh-bay-san-pham-img-list img {
+        height: 120px;
+        width: auto;
+    }
+
+    .trinh-bay-san-pham-main-img {
+        width: auto;
+        height: 510px;
+    }
+
+    .trinh-bay-san-pham-right {
+        margin: 0px 30px;
+    }
+
+    .trinh-bay-san-pham-right h1 {
+        font-size: 22px;
+    }
+
+    .trinh-bay-san-pham-right-star {
+        gap: 3px;
+        font-size: 13px;
+    }
+
+    .trinh-bay-san-pham-right-price {
+        margin: 10px 0px;
+        font-size: 18px;
+    }
+
+    .trinh-bay-san-pham-right-description {
+        font-size: 13px;
+    }
+
+    .trinh-bay-san-pham-right-size h1 {
+        margin-top: 20px;
+        font-size: 20px;
+    }
+}
+
+@media(max-width: 1024px) {
+    .trinh-bay-san-pham {
+        flex-direction: row;
+        margin: 0px 30px;
+        align-items: flex-start;
+    }
+
+    .trinh-bay-san-pham-left {
+        flex-direction: column;
+        width: auto;
+        flex-shrink: 1;
+        justify-content: flex-start;
+    }
+
+    .trinh-bay-san-pham-img-list {
+        flex-direction: column;
+        margin-bottom: 0;
+    }
+
+    .trinh-bay-san-pham-img-list img {
+        height: 100px;
+        width: auto;
+    }
+
+    .trinh-bay-san-pham-main-img {
+        width: auto;
+        height: auto;
+        max-width: 450px;
+        max-height: 600px;
+    }
+
+    .trinh-bay-san-pham-right {
+        margin: 0 0 0 40px;
+        width: auto;
+        flex: 1;
+    }
+
+    .trinh-bay-san-pham-info-below {
+        width: 100%;
+    }
+}
+
+@media(max-width: 900px) {
+    .trinh-bay-san-pham {
+        margin: 0px auto;
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+    .trinh-bay-san-pham-left {
+        flex-direction: column;
+        gap: 8px;
+        width: auto;
+        flex-shrink: 1;
+    }
+
+    .trinh-bay-san-pham-img-list {
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 0;
+    }
+
+    .trinh-bay-san-pham-img-list img {
+        height: 60px;
+        width: auto;
+        object-fit: cover;
+    }
+
+    .trinh-bay-san-pham-main-img {
+        width: auto;
+        height: auto;
+        max-width: 400px;
+        max-height: 550px;
+    }
+
+    .trinh-bay-san-pham-right {
+        margin: 0 0 0 20px;
+        width: auto;
+        flex: 1;
+    }
+
+    .trinh-bay-san-pham-info-below {
+        margin-top: 0;
+        width: 100%;
+        padding: 0;
+    }
+}
+
+@media(max-width: 600px) {
+    .trinh-bay-san-pham {
+        margin: 0px 10px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .trinh-bay-san-pham-left {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .trinh-bay-san-pham-img-list {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .trinh-bay-san-pham-img-list img {
+        height: 50px;
+        width: auto;
+        object-fit: cover;
+    }
+
+    .trinh-bay-san-pham-main-img {
+        width: auto;
+        max-width: 300px;
+        height: auto;
+        max-height: 450px;
+    }
+
+    .trinh-bay-san-pham-right {
+        margin: 20px 0 0 0;
+        width: 100%;
+    }
+
+    .trinh-bay-san-pham-info-below {
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+}
+
+@media(max-width: 600px) {
+    .trinh-bay-san-pham {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .trinh-bay-san-pham-left {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        width: 100%;
+    }
+
+    .trinh-bay-san-pham-img {
+        order: 1;
+    }
+
+    .trinh-bay-san-pham-img-list {
+        flex-direction: row;
+        gap: 8px;
+        justify-content: center;
+        margin-top: 16px;
+        order: 2;
+    }
+
+    .trinh-bay-san-pham-img-list img {
+        height: 60px;
+        width: 60px;
+        object-fit: cover;
+    }
+
+    .trinh-bay-san-pham-main-img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .trinh-bay-san-pham-info-below {
+        padding: 0 10px;
+        order: 3;
+        margin: 20px 0 0 0;
+    }
+
+    .trinh-bay-san-pham-right-category {
+        font-size: 16px;
+    }
+
+    .trinh-bay-san-pham-right-button {
+        width: 130px;
+        font-size: 15px;
+        padding: 12px 0px;
+    }
+}

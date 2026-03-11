@@ -1,0 +1,166 @@
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 20;
+}
+
+.footer-logo p {
+    color: #383838;
+    font-size: 46px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.footer-link {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    color: #252525;
+    font-size: 20px;
+}
+
+.footer-link li {
+    cursor: pointer;
+}
+
+.footer-social-icon {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-icons-container {
+    padding: 12px;
+    padding-bottom: 8px;
+    background: #fbfbfb;
+    border: 1px solid #ebebeb;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-icons-container.clickable {
+    cursor: pointer;
+}
+
+.footer-icons-container.clickable:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.footer-icons-container:not(.clickable) {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.footer-icons-container img {
+    width: 20px;
+    height: 20px;
+}
+
+.zalo-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0068ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-copyright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+    font-size: 20px;
+}
+
+.footer-copyright hr {
+    width: 80%;
+    border: none;
+    border-radius: 10px;
+    height: 3px;
+    background: #c7c7c7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer {
+        gap: 25px;
+        padding: 40px 20px;
+    }
+
+    .footer-logo p {
+        font-size: 36px;
+    }
+
+    .footer-link {
+        gap: 30px;
+        font-size: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-social-icon {
+        gap: 15px;
+    }
+
+    .footer-copyright {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        gap: 20px;
+        padding: 30px 15px;
+    }
+
+    .footer-logo p {
+        font-size: 28px;
+    }
+
+    .footer-link {
+        gap: 20px;
+        font-size: 16px;
+    }
+
+    .footer-social-icon {
+        gap: 10px;
+    }
+
+    .footer-icons-container {
+        padding: 10px;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+    }
+
+    .footer-icons-container img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .zalo-text {
+        font-size: 18px;
+    }
+
+    .footer-copyright {
+        font-size: 14px;
+    }
+}

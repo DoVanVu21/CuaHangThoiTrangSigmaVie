@@ -1,0 +1,132 @@
+.gio-hang-san-pham {
+        margin: 100px 170px;
+}
+.gio-hang-san-pham hr{
+    height: 3px;
+    background: #e2e2e2;
+    border: 0;
+}
+.gio-hang-format-main{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    padding: 20px 0px;
+    color: #454545;
+    font-size: 18px;
+    font-weight: 600;
+}
+.gio-hang-format{
+    font-size: 17px;
+    font-weight: 500;
+}
+.carticon-product-icon{
+    height: 62px;
+
+}
+.gio-hang-san-pham-remove-icon{
+    width: 15px;
+    margin: 0px 40px;
+    cursor: pointer;
+}
+.gio-hang-san-pham-so-luong{
+    width: 64px;
+    height: 50px;
+    border: 2px solid #ebebeb;
+    background: white;
+}
+.gio-hang-san-pham-down{
+    display: flex;
+    margin: 100px 0px;
+}
+.gio-hang-san-pham-tong-cong{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 40px;
+}
+.gio-hang-san-pham-tong-cong-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+.gio-hang-san-pham-tong-cong button{
+    width: 262px;
+    height: 58px;
+    outline: none;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.gio-hang-san-pham-promocode{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+}
+.gio-hang-san-pham-promobox{
+    color: #555;
+}
+.gio-hang-san-pham-promobox{
+    width: 504px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 58px;
+    background: #eaeaea;
+}
+.gio-hang-san-pham-promobox input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 330px;
+    height: 50px;
+}
+.gio-hang-san-pham-promobox button{
+    width: 170px;
+    height: 58px;
+    font-size: 16px;
+    background: black;
+    color: white;
+    cursor: pointer;  
+}
+@media(max-width: 1280px) {
+    .gio-hang-san-pham {
+        margin: 60px 50px;
+    }
+    .gio-hang-san-pham-format-main {
+        grid-template-columns: 0.5fr 3fr 0.5fr 0.5fr 0.5fr 0.5fr;
+        gap: 20px;
+        padding: 15px 0px;
+        font-size: 15px;
+    }
+    .carticon-product-icon{
+        height: 50px;
+    }
+    .gio-hang-san-pham-remove-icon{
+        margin: auto;
+    }
+    .gio-hang-san-pham-so-luong{
+        width: 40px;
+        height: 30px;
+    }
+    .gio-hang-san-pham-down{
+        margin: 50px 0px;
+        flex-direction: column;
+        gap: 80px;
+    }
+    .gio-hang-san-pham-tong-cong{
+        margin: 0;
+    }
+    .gio-hang-san-pham-tong-cong button{
+        max-width: 200px;
+        height: 45px;
+        font-size: 13px;
+    }
+    .gio-hang-san-pham-promobox{
+        
+    }
+}

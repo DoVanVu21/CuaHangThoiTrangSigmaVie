@@ -1,0 +1,451 @@
+/* Main cart container */
+.gio-hang {
+    margin: 120px 170px;
+}
+
+/* Cart header section */
+.gio-hang-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.gio-hang-header h1 {
+    color: #333;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.continue-shopping {
+    color: #333;
+    font-size: 16px;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.continue-shopping:hover {
+    color: #666;
+}
+
+/* Header alignment - all use same base styling */
+.gio-hang-header-sap-pham {
+    text-align: left;
+}
+
+.gio-hang-header-so-luong {
+    text-align: center;
+}
+
+.gio-hang-header-tong {
+    text-align: right;
+}
+
+/* Header grid container - aligns with product item columns */
+.gio-hang-format-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Ensure all headers have same styling */
+.gio-hang-format-main p {
+    color: #999;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.gio-hang-format {
+    display: none;
+}
+
+.gio-hang-item {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 0px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Column 1: Product Image + Info */
+.gio-hang-item>*:nth-child(1) {
+    display: flex;
+    align-items: center;
+}
+
+/* Column 2: Quantity Controls */
+.gio-hang-item>*:nth-child(2) {
+    display: flex;
+    justify-content: center;
+}
+
+/* Column 3: Total Price + Delete */
+.gio-hang-item>*:nth-child(3) {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.gio-hang-item-image-name {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.gio-hang-item-image {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.gio-hang-item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.gio-hang-item-name {
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    max-width: 100%;
+}
+
+.gio-hang-item-price {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+.gio-hang-item-size {
+    color: #999;
+    font-size: 14px;
+    margin: 0;
+}
+
+.gio-hang-item-quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 8px 12px;
+    width: 120px;
+    margin: 0 auto;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.gio-hang-item-quantity button {
+    width: 28px;
+    height: 28px;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+
+.gio-hang-item-quantity button:hover {
+    background: #f5f5f5;
+    color: #333;
+}
+
+.gio-hang-item-quantity span {
+    font-weight: 500;
+    text-align: center;
+    color: #333;
+    font-size: 15px;
+    flex: 1;
+}
+
+.gio-hang-item-total-delete {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-right: 0;
+}
+
+.gio-hang-item-total {
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.gio-hang-item-delete {
+    width: 16px;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: opacity 0.3s ease;
+}
+
+.gio-hang-item-delete:hover {
+    opacity: 0.7;
+}
+
+.gio-hang-format hr {
+    height: 3px;
+    background: #e2e2e2;
+    border: none;
+}
+
+.gio-hang-down {
+    display: flex;
+    margin: 100px 0px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.gio-hang-total {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 40px;
+}
+
+.gio-hang-total-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+
+.gio-hang-total button {
+    width: 262px;
+    height: 58px;
+    outline: none;
+    border: none;
+    background: #ff5a5a;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.gio-hang-total button:hover {
+    background: #ff4141;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 90, 90, 0.3);
+}
+
+.gio-hang-promocode {
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.gio-hang-promocode p {
+    color: #555;
+}
+
+.gio-hang-promobox {
+    width: 504px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 58px;
+    background: #eaeaea;
+    display: flex;
+    align-items: center;
+}
+
+.gio-hang-promobox input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 330px;
+    height: 50px;
+}
+
+.gio-hang-promobox button {
+    width: 170px;
+    height: 58px;
+    font-size: 16px;
+    background: black;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    transition: all 0.3s ease;
+}
+
+.gio-hang-promobox button:hover {
+    background: #333;
+}
+
+/* Responsive */
+@media (min-width: 1400px) {
+    .gio-hang-item-quantity {
+        width: 140px;
+        padding: 10px 14px;
+    }
+
+    .gio-hang-item-quantity button {
+        width: 30px;
+        height: 30px;
+        font-size: 20px;
+    }
+
+    .gio-hang-item-quantity span {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .gio-hang {
+        margin: 60px 50px;
+    }
+
+    .gio-hang-header h1 {
+        font-size: 32px;
+    }
+
+    .gio-hang-format-main {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 20px;
+    }
+
+    .gio-hang-item {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 20px;
+    }
+
+    .gio-hang-item-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .gio-hang-item-quantity {
+        width: 100px;
+        padding: 6px 10px;
+    }
+
+    .gio-hang-item-quantity button {
+        width: 24px;
+        height: 24px;
+        font-size: 16px;
+    }
+
+    .gio-hang-item-quantity span {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gio-hang {
+        margin: 60px 20px;
+    }
+
+    .gio-hang-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .gio-hang-header h1 {
+        font-size: 28px;
+    }
+
+    .gio-hang-format-main {
+        display: none;
+    }
+
+    .gio-hang-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 20px 0px;
+        position: relative;
+    }
+
+    .gio-hang-item>*:nth-child(1) {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    /* Quantity moves to below Size on mobile */
+    .gio-hang-item>*:nth-child(2) {
+        width: 100%;
+        justify-content: flex-start;
+        margin-top: 8px;
+    }
+
+    .gio-hang-item>*:nth-child(3) {
+        width: 100%;
+        justify-content: flex-end;
+        align-items: center;
+        margin-top: 12px;
+    }
+
+    .gio-hang-item-image-name {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .gio-hang-item-info {
+        width: 100%;
+        flex: 1;
+    }
+
+    .gio-hang-item-quantity {
+        width: 100%;
+        max-width: 160px;
+        padding: 8px 10px;
+        margin: 0;
+    }
+
+    .gio-hang-item-quantity button {
+        width: 26px;
+        height: 26px;
+        font-size: 16px;
+    }
+
+    .gio-hang-item-quantity span {
+        font-size: 15px;
+    }
+
+    .gio-hang-item-total-delete {
+        width: 100%;
+        justify-content: flex-end;
+        gap: 15px;
+    }
+
+    .gio-hang-san-pham-promobox {
+        width: 100%;
+    }
+
+    .gio-hang-san-pham-promobox input {
+        width: 70%;
+    }
+
+    .gio-hang-san-pham-promobox button {
+        width: 30%;
+    }
+}
